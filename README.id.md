@@ -73,6 +73,7 @@ Plugin `antislop` ([miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/
 - `api-test-collection`: Menyusun dan merawat koleksi uji API dengan Bruno dan Hoppscotch.
 - `backend-feature-docs`: Mendokumentasikan implementasi fitur backend dari kode yang ada.
 - `frontend-feature-docs`: Mendokumentasikan implementasi fitur frontend dari kode yang ada.
+- `mvp-migrate`: Memigrasikan proyek lama secara aman ke arsitektur `fullstack-mvp-starter` dengan menjaga keutuhan data dan paritas fitur.
 - `strategy-handoff-breakdown`: Memecah rencana teknis menjadi tugas kecil paralel di `docs/handoff/`.
 - `swarm`: Menjalankan kerja paralel beberapa agen melalui papan pesan bersama.
 

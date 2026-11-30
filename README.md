@@ -73,6 +73,7 @@ The `antislop` plugin ([miqdadbadjuber/anti-slop](https://github.com/miqdadbadju
 - `api-test-collection`: Build and maintain Bruno and Hoppscotch API test collections.
 - `backend-feature-docs`: Document backend features from existing code.
 - `frontend-feature-docs`: Document frontend features from existing code.
+- `mvp-migrate`: Safely migrate an existing repository to the `fullstack-mvp-starter` architecture with non-destructive data preservation and parity checks.
 - `strategy-handoff-breakdown`: Break technical plans into small parallel tasks under `docs/handoff/`.
 - `swarm`: Run parallel multi-agent work through a shared message board.
 
